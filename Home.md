@@ -129,3 +129,19 @@ argparser = argparse.ArgumentParser(
     parents=[tools.argparser])
 
 flags = argparser.parse_args(sys.argv[1:])```
+
+
+
+```bash
+ubuntu@ip-10-0-0-137:~/pinpoint/quickstart/hbase/hbase-0.94.25/logs$ tail -f hbase-ubuntu-master-ip-10-0-0-137.log
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=64 average=64.0 mostloaded=64 leastloaded=64
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=16 average=16.0 mostloaded=16 leastloaded=16
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=8 average=8.0 mostloaded=8 leastloaded=8
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=1 average=1.0 mostloaded=1 leastloaded=1
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=16 average=16.0 mostloaded=16 leastloaded=16
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=1 average=1.0 mostloaded=1 leastloaded=1
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=8 average=8.0 mostloaded=8 leastloaded=8
+2015-01-22 01:57:48,303 INFO org.apache.hadoop.hbase.master.LoadBalancer: Skipping load balancing because balanced cluster; servers=1 regions=1 average=1.0 mostloaded=1 leastloaded=1
+2015-01-22 01:57:48,317 DEBUG org.apache.hadoop.hbase.client.MetaScanner: Scanning .META. starting at row= for max=2147483647 rows using org.apache.hadoop.hbase.client.HConnectionManager$HConnectionImplementation@7617b052
+2015-01-22 01:57:48,342 DEBUG org.apache.hadoop.hbase.master.CatalogJanitor: Scanned 131 catalog row(s) and gc'd 0 unreferenced parent region(s)
+```
