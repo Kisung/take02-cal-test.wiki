@@ -106,3 +106,26 @@ BASE_DIR=`dirname "$bin"`
 WEB_DIR=$BASE_DIR/web
 ```
 ------------------
+
+
+
+
+
+```python
+import httplib2
+import sys
+
+from apiclient.discovery import build
+from oauth2client.file import Storage
+from oauth2client.client import flow_from_clientsecrets
+
+from pprint import pprint
+import argparse
+from oauth2client import tools
+
+argparser = argparse.ArgumentParser(
+    description=__doc__,
+    formatter_class=argparse.RawDescriptionHelpFormatter,
+    parents=[tools.argparser])
+
+flags = argparser.parse_args(sys.argv[1:])```
