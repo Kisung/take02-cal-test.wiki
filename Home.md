@@ -128,7 +128,9 @@ argparser = argparse.ArgumentParser(
     formatter_class=argparse.RawDescriptionHelpFormatter,
     parents=[tools.argparser])
 
-flags = argparser.parse_args(sys.argv[1:])```
+flags = argparser.parse_args(sys.argv[1:])
+
+```
 
 
 테스트
