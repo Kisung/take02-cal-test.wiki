@@ -1,6 +1,6 @@
 Welcome to the take02-cal-test wiki!
 
-일반 텍스트
+일반 텍스트로 디렉토리 구조 붙여넣기
 -----------------------
 drwxr-xr-x 11 ubuntu ubuntu    4096 Jan 21 07:07 ./
 drwxrwxr-x  3 ubuntu ubuntu    4096 Jan 21 07:07 ../
@@ -22,9 +22,11 @@ drwxr-xr-x  3 ubuntu ubuntu    4096 Nov  8 17:00 security/
 drwxr-xr-x  9 ubuntu ubuntu    4096 Nov  8 17:00 src/
 ubuntu@ip-10-0-0-137:~/pinpoint/quickstart/hbase/hbase-0.94.25$ cd logs/
 ubuntu@ip-10-0-0-137:~/pinpoint/quickstart/hbase/hbase-0.94.25/logs$ ll
+
 -------------------
 
-코드블럭 테스트
+
+마크다운 코드블럭 적용
 
 ```bash
 drwxr-xr-x 11 ubuntu ubuntu    4096 Jan 21 07:07 ./
@@ -47,4 +49,60 @@ drwxr-xr-x  3 ubuntu ubuntu    4096 Nov  8 17:00 security/
 drwxr-xr-x  9 ubuntu ubuntu    4096 Nov  8 17:00 src/
 ubuntu@ip-10-0-0-137:~/pinpoint/quickstart/hbase/hbase-0.94.25$ cd logs/
 ubuntu@ip-10-0-0-137:~/pinpoint/quickstart/hbase/hbase-0.94.25/logs$ ll
+
 ```
+
+
+텍스트 스크립트
+
+
+#!/usr/bin/env bash
+
+this="${BASH_SOURCE-$0}"
+while [ -h "$this" ]; do
+  ls=`ls -ld "$this"`
+  link=`expr "$ls" : '.*-> \(.*\)$'`
+  if expr "$link" : '.*/.*' > /dev/null; then
+    this="$link"
+  else
+    this=`dirname "$this"`/"$link"
+  fi
+done
+
+# convert relative path to absolute path
+bin=`dirname "$this"`
+script=`basename "$this"`
+bin=`cd "$bin">/dev/null; pwd`
+this="$bin/$script"
+
+BASE_DIR=`dirname "$bin"`
+WEB_DIR=$BASE_DIR/web
+
+
+
+----------------------
+```bash
+
+#!/usr/bin/env bash
+
+this="${BASH_SOURCE-$0}"
+while [ -h "$this" ]; do
+  ls=`ls -ld "$this"`
+  link=`expr "$ls" : '.*-> \(.*\)$'`
+  if expr "$link" : '.*/.*' > /dev/null; then
+    this="$link"
+  else
+    this=`dirname "$this"`/"$link"
+  fi
+done
+
+# convert relative path to absolute path
+bin=`dirname "$this"`
+script=`basename "$this"`
+bin=`cd "$bin">/dev/null; pwd`
+this="$bin/$script"
+
+BASE_DIR=`dirname "$bin"`
+WEB_DIR=$BASE_DIR/web
+```
+------------------
